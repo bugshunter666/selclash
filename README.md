@@ -1,5 +1,7 @@
 # selclash
 
+[![ci](https://github.com/bugshunter666/selclash/actions/workflows/ci.yml/badge.svg)](https://github.com/bugshunter666/selclash/actions/workflows/ci.yml)
+
 Find 4-byte selector collisions in Solidity ABIs, including a proxy ABI against an implementation ABI.
 
 ## Why this exists
