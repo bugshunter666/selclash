@@ -1,0 +1,20 @@
+{
+  "contractName": "LegacyPricing",
+  "abi": [
+    {
+      "type": "function",
+      "name": "gasprice_bit_ether",
+      "inputs": [{ "type": "int128" }],
+      "outputs": [],
+      "stateMutability": "nonpayable"
+    },
+    {
+      "type": "function",
+      "name": "quote",
+      "inputs": [{ "type": "uint256" }],
+      "outputs": [{ "type": "uint256" }],
+      "stateMutability": "view"
+    }
+  ],
+  "bytecode": { "object": "0x" }
+}

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "selclash"
+version = "0.1.0"
+description = "Find 4-byte selector collisions in Solidity ABIs, including proxy against implementation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "bugshunter666" }]
+keywords = ["ethereum", "solidity", "abi", "selector", "security"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/bugshunter666/selclash"
+
+[project.scripts]
+selclash = "selclash.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
